@@ -1,0 +1,4 @@
+name: Protectioncommandblock
+version: '${project.version}'
+main: ringoame196.protectioncommandblock.Protectioncommandblock
+api-version: 1.14
