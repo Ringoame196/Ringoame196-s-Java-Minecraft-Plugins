@@ -1,0 +1,8 @@
+name: minigame
+version: '${project.version}'
+main: com.github.ringoame196.minigame.Minigame
+commands:
+  lobby:
+    description: ロビーに戻るコマンド
+    aliases:
+      - lb
