@@ -1,0 +1,4 @@
+name: invalidTNT
+version: '${project.version}'
+main: ringoame196.invalidtnt.InvalidTNT
+api-version: 1.14
