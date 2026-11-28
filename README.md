@@ -15,3 +15,5 @@
 | [Userinfo](./Userinfo/) | プレイヤーの情報を出す |
 | [vote](./vote/) | 投票できるようになるプラグイン |
 | [wallet](./wallet/) | マイクラに財布を追加することができるプラグイン |
+
+ビルド済みの .jar ファイルは [Releases](https://github.com/Ringoame196/Ringoame196-s-Java-Minecraft-Plugins/releases) からダウンロードできます
