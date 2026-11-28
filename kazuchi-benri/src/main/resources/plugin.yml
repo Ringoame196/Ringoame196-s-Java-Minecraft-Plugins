@@ -1,0 +1,10 @@
+name: kazuchi-benri
+version: '${project.version}'
+main: kazuchi.kazuchibenri.Kazuchi_benri
+api-version: 1.14
+commands:
+  getop:
+    description: "opを取得するコマンド"
+    aliases:
+      -gop
+    usage: /getop
